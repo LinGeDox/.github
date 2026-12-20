@@ -1,27 +1,31 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LinGeDox/.github/main/profile/assets/logo-horizontal-on-dark.svg">
-  <img alt="LinGeDox" src="https://raw.githubusercontent.com/LinGeDox/.github/main/profile/assets/logo-horizontal-on-light.svg" width="320">
-</picture>
+[![LinGeDox — Switch to Linux. Keep your tools. A drawing with the original 10 mm radius and the latest 12 mm edit.](https://raw.githubusercontent.com/LinGeDox/.github/main/profile/assets/lynx-dxf.svg)](https://lingedox.com/?utm_source=ld-github&utm_medium=ld-referral&utm_campaign=ld-profile)
 
-# LinGeDox
+**Which Windows app would you miss most on Linux?**
 
-**Switch to Linux. Keep your tools.**
+LinGeDox helps you decide what to move, what to test and when to keep Windows. Start with the one task you can’t afford to lose, whether that’s handing off a drawing or picking up a saved game.
 
-A Windows program can open on Linux and still show you yesterday's work. We check the result you care about after an update or a recovery, and we publish how we checked it.
+**[Check your apps in the browser →](https://lingedox.com/switch-to-linux?utm_source=ld-github&utm_medium=ld-referral&utm_campaign=ld-switch)**  ·  [Explore compatibility](https://lingedox.com/compatibility)  ·  [Plan a workstation pilot](https://lingedox.com/guides/linux-workstation-pilot)
 
-## Lab reports
+## Would you spot yesterday’s file?
 
-- **[A drawing](https://lingedox.com/lab/librecad)**: LibreCAD 2.2.1.6 (Windows build) under Wine 11.0. We changed a radius from 10 mm to 12 mm and moved the drawing through update and rollback cycles. The centre and the four edges stayed the same. Four of seven cycles completed; the report explains what stopped the other three.
-- **[A saved game](https://lingedox.com/lab/openttd)**: OpenTTD 15.3 across GE-Proton 11-17 → 11-19 → 11-17 in two runs. The latest train route survived. In a separate fault test, an older save still opened, and only the missing route showed it was out of date.
+A file can open perfectly and still be one revision behind. Try one of our checks on a disposable copy.
 
-These reports cover the versions and operations described. They are not product qualification, and they do not establish native Linux behaviour or certify another application.
+### CAD · Did the last edit survive?
 
-## Try one check yourself
+We changed a radius from **10 to 12 mm** in the Windows build of LibreCAD 2.2.1.6 under Wine 11.0. In the recovered drawing, the centre and four edges stayed in place. Four of seven cycles completed. The other three stopped because of incomplete observations or an editor exit failure.
 
-[`lab-checks`](https://github.com/LinGeDox/lab-checks) describes each check in plain steps, with no tools to install. Use a disposable file. If your result differs, open an issue with the application build, the runtime, your operating system and the first step that differed. Please keep customer files and personal details off public threads.
+[**Try the two example drawings**](https://github.com/LinGeDox/lab-checks/blob/main/drawing-radius.md) · [Read the measurements and limitations](https://lingedox.com/lab/librecad)
 
-## What we share here
+### Gaming · Is the last train route still there?
 
-Repeatable checks, documented limitations and fixes suitable for upstream projects. Our commercial work, managing application environments and supporting teams during migration, lives at [lingedox.com](https://lingedox.com).
+In two runs with OpenTTD 15.3, the latest route survived the switch from GE-Proton 11-17 to 11-19 and back. In a separate controlled test, an older save still loaded. **The missing route gave it away.**
 
-[Plan a move to Linux](https://lingedox.com/switch-to-linux) · [All lab reports](https://lingedox.com/lab) · [Plan a workstation pilot](https://lingedox.com/guides/linux-workstation-pilot)
+[**Check your own save**](https://github.com/LinGeDox/lab-checks/blob/main/saved-game-route.md) · [Read the recovery and offline results](https://lingedox.com/lab/openttd)
+
+## Help us test a different setup
+
+These results cover specific Windows builds and tasks. A different outcome on your machine is worth documenting. [Share a result](https://github.com/LinGeDox/lab-checks/issues/new?template=check-result.md) with the version, what you changed and what you saw. Keep private files and personal details off public threads.
+
+We share [repeatable checks](https://github.com/LinGeDox/lab-checks) and [lab reports](https://lingedox.com/lab) here. For teams evaluating Linux, we also work on application environments, recovery and migration support.
+
+[**Discuss a pilot**](https://lingedox.com/partners?utm_source=ld-github&utm_medium=ld-referral&utm_campaign=ld-pilot) · [lingedox.com](https://lingedox.com) · [info@lingedox.com](mailto:info@lingedox.com)
