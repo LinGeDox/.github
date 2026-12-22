@@ -29,3 +29,7 @@ These results cover specific Windows builds and tasks. A different outcome on yo
 We share [repeatable checks](https://github.com/LinGeDox/lab-checks) and [lab reports](https://lingedox.com/lab) here. For teams evaluating Linux, we also work on application environments, recovery and migration support.
 
 [**Discuss a pilot**](https://lingedox.com/partners?utm_source=ld-github&utm_medium=ld-referral&utm_campaign=ld-pilot) · [lingedox.com](https://lingedox.com) · [info@lingedox.com](mailto:info@lingedox.com)
+
+Follow new results: [Bluesky @lingedox.com](https://bsky.app/profile/lingedox.com) · [YouTube @LinGeDox](https://www.youtube.com/@LinGeDox)
+
+Missing your application? [Request it](https://lingedox.com/request-app?utm_source=ld-github&utm_medium=ld-referral&utm_campaign=ld-migration-001&utm_content=ld-general-01) – your feedback helps us decide what to test next.
